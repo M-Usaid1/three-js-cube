@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cube</title>
+  </head>
+  <style>
+  #fullMessage {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #0f172a;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-size: 30px;
+  opacity: 0;
+  transition: opacity 1s ease;
+  z-index: 2000;
+}
+
+#fullMessage.show {
+  opacity: 1;
+}
+#eidBanner {
+  position: fixed;
+  top: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0f172a;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 18px;
+  z-index: 1000;
+  transition: top 0.8s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+#eidBanner.show {
+  top: 20px;
+}
+ 
+</style>
+  <body>
+    <div id="eidBanner">
+  Muhammad Usaid B23110006118 (Click On the Cube to see effect) ✨
+</div>
+    <div id="fullMessage">
+  🌙 Eid Mubarak   
+  <br><br>
+  Wishing you a joyful Eid! ✨  
+</div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
